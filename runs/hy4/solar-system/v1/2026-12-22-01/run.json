@@ -1,0 +1,28 @@
+{
+  "model_id": "hy4",
+  "model_version": "4",
+  "client": "WorkBuddy",
+  "task_id": "solar-system",
+  "task_version": "v1",
+  "task_commit": null,
+  "run_id": "2026-12-22-01",
+  "started_at": null,
+  "received_date": "2026-12-22",
+  "environment": {
+    "os": null,
+    "device": null
+  },
+  "settings": {
+    "thinking_mode": null
+  },
+  "elapsed_s": null,
+  "tokens": null,
+  "cost": null,
+  "currency": null,
+  "followups": null,
+  "status": "delivered",
+  "verification": "partial",
+  "score": null,
+  "score_max": null,
+  "notes": "2026-12-22历史横评发布包中归档；日期是收集/发布准备日期，不保证生成日期。原工程录屏，非原始源码。"
+}

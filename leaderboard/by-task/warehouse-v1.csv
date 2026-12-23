@@ -1,0 +1,4 @@
+﻿model,passed,generated,completed,completion_pct,unfinished,mean_s,p95_s,longest_wait,distance_cells,cells_per_done,mean_battery_pct,depleted_robots,actual_state_records
+Kimi K3.2 Flash,True,1080,609,56.39,471,45.07,168,240,37263,61.19,60.42,0,60050
+DeepSeek V4.1 Flash 1214,True,1080,694,64.26,386,43.38,166.25,240,42794,61.66,43.62,0,60000
+GPT-6.3 Astra Medium,True,1080,711,65.83,369,41.56,154.75,239,43430,61.08,58.27,0,60050

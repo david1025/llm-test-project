@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "errors": {},
+  "examples": {},
+  "metrics": {
+    "generated": 1080,
+    "verified_completed": 711,
+    "completion_rate_pct": 65.83333333333333,
+    "avg_completion_seconds": 41.56258790436006,
+    "p95_completion_seconds": 154.75,
+    "longest_uncompleted_wait_seconds": 239,
+    "total_distance_cells": 43430,
+    "distance_per_completed_order": 61.082981715893105,
+    "avg_final_battery_pct": 58.268,
+    "charge_robot_steps": 2500,
+    "charge_gain_percentage_points": 3125.0,
+    "depleted_robots": [],
+    "fault_recovery_first_move_seconds": {
+      "3": 0.25,
+      "12": 0.25,
+      "21": 0.25,
+      "34": 0.25,
+      "47": 0.25
+    },
+    "phase_snapshots": [
+      {
+        "time": 0.0,
+        "generated": 0,
+        "completed": 0,
+        "backlog": 0
+      },
+      {
+        "time": 60.0,
+        "generated": 120,
+        "completed": 83,
+        "backlog": 37
+      },
+      {
+        "time": 120.0,
+        "generated": 720,
+        "completed": 280,
+        "backlog": 440
+      },
+      {
+        "time": 180.0,
+        "generated": 840,
+        "completed": 446,
+        "backlog": 394
+      },
+      {
+        "time": 240.0,
+        "generated": 960,
+        "completed": 576,
+        "backlog": 384
+      },
+      {
+        "time": 300.0,
+        "generated": 1080,
+        "completed": 711,
+        "backlog": 369
+      }
+    ],
+    "empty_distance_cells": 21345,
+    "minimum_battery_pct": 4.0
+  },
+  "trace_state_records": 60050,
+  "limitations": [
+    "Verifies exported trace, orders, geometry, energy, custody, pickup/drop timing and sampled fault/closure states; not a proof against fabricated logs or hidden look-ahead.",
+    "State-based recovery latency is time to first movement after 240s, not full recovery of throughput.",
+    "UI, speed controls, and actual wall-clock compute time require same-device separate tests.",
+    "GPT trace does not provide per-tick generated/completed counters; adapter derives them from order times; separate original per-second series and final report cross-checked."
+  ],
+  "original_report_crosschecks": [],
+  "input_sha256": "6974e59fdf13bf9200aaa791d893440acf48bbf35d6699062f70508b39583aa8"
+}

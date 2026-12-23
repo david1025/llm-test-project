@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智能物流仓库机器人调度模拟系统 · Smart Warehouse Fleet Simulator</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="shell">
+  <!-- ================= 顶部控制栏 ================= -->
+  <header id="topbar">
+    <div class="brand">
+      <div class="logo">
+        <svg viewBox="0 0 32 32" width="30" height="30"><rect x="2" y="2" width="28" height="28" rx="6" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M8 12h16M8 20h16M12 8v16M20 8v16" stroke="#22d3ee" stroke-width="1.6" opacity=".7"/><rect x="13" y="13" width="6" height="6" fill="#f59e0b"/></svg>
+      </div>
+      <div class="brand-text">
+        <div class="title">智能物流仓库 · 机器人调度模拟系统</div>
+        <div class="subtitle">SMART WAREHOUSE FLEET SCHEDULING · DIGITAL TWIN</div>
+      </div>
+      <div id="modeBadge" class="mode-badge standard">标准压力测试</div>
+    </div>
+
+    <div class="clock">
+      <div class="clock-main">
+        <span id="simTime">000.00</span><small>s</small>
+      </div>
+      <div class="clock-meta">
+        <span>第 <b id="simStep">0</b> / 1200 步</span>
+        <span class="dot">·</span>
+        <span>速度 <b id="simSpeedLabel">1×</b></span>
+        <span class="dot">·</span>
+        <span id="simStatus">已就绪</span>
+      </div>
+      <div class="progress"><div id="simProgress"></div></div>
+    </div>
+
+    <div class="controls">
+      <button id="btnPlay" class="btn primary" title="开始 / 暂停 (空格)">▶ 开始</button>
+      <button id="btnStep" class="btn" title="单步执行 0.25 秒">⏭ 单步</button>
+      <button id="btnRestart" class="btn" title="重置仿真">↺ 重新开始</button>
+      <div class="speed-group" id="speedGroup" title="模拟速度（只改变运行快慢，不改变调度结果）">
+        <button data-speed="1" class="spd active">1×</button>
+        <button data-speed="5" class="spd">5×</button>
+        <button data-speed="10" class="spd">10×</button>
+        <button data-speed="20" class="spd">20×</button>
+      </div>
+      <button id="btnStress" class="btn accent" title="一键运行 300 秒标准压力测试">⚡ 一键压力测试</button>
+      <button id="btnFree" class="btn ghost" title="切换自由实验模式">🧪 自由实验</button>
+      <button id="btnFast" class="btn ghost" title="无动画快速运行完整 300 秒（用于验证）">⏩ 无动画快速运行</button>
+    </div>
+  </header>
+
+  <!-- ================= 主体 ================= -->
+  <main id="main">
+    <section id="mapArea">
+      <canvas id="mapCanvas"></canvas>
+
+      <!-- 突发事件醒目提示 -->
+      <div id="alertBanner" class="alert-banner"></div>
+
+      <!-- 地图工具条 -->
+      <div id="mapToolbar" class="floating-panel">
+        <button id="tgPaths" class="tg active" title="显示/隐藏机器人规划路径">路径</button>
+        <button id="tgGrid" class="tg active" title="显示/隐藏网格">网格</button>
+        <button id="tgHeat" class="tg" title="显示/隐藏交通拥堵热力图">热力图</button>
+        <span class="sep"></span>
+        <button id="zoomIn" class="tg" title="放大">＋</button>
+        <button id="zoomOut" class="tg" title="缩小">－</button>
+        <button id="zoomFit" class="tg" title="恢复全景">全景</button>
+      </div>
+
+      <!-- 自由实验工具条 -->
+      <div id="freeToolbar" class="floating-panel free-tools">
+        <span class="ft-label">自由实验工具</span>
+        <button class="tg tool active" data-tool="select">选择/查看</button>
+        <button class="tg tool" data-tool="obstacle-add">添加障碍</button>
+        <button class="tg tool" data-tool="obstacle-remove">移除障碍</button>
+        <button id="btnAddOrder" class="tg">追加订单</button>
+        <button id="btnAddOrder10" class="tg">追加×10</button>
+        <button id="btnToggleRobot" class="tg">停用/恢复选中机器人</button>
+        <button id="btnClearObstacles" class="tg">清空自建障碍</button>
+      </div>
+
+      <!-- 图例 -->
+      <div id="legend" class="floating-panel legend">
+        <span><i class="dot idle"></i>空闲</span>
+        <span><i class="dot toPick"></i>前往取货</span>
+        <span><i class="dot picking"></i>取货中</span>
+        <span><i class="dot carrying"></i>运输中</span>
+        <span><i class="dot unloading"></i>卸货中</span>
+        <span><i class="dot toCharger"></i>前往充电</span>
+        <span><i class="dot charging"></i>充电中</span>
+        <span><i class="dot waiting"></i>等待/拥堵</span>
+        <span><i class="dot faulted"></i>故障</span>
+      </div>
+
+      <div id="fastProgress" class="fast-progress hidden">正在无动画快速运行… <b id="fastProgressText">0%</b></div>
+    </section>
+
+    <!-- ================= 右侧数据面板 ================= -->
+    <aside id="sidebar">
+      <section class="panel kpi-panel">
+        <h3><span class="ico">▦</span>实时数据监控<span class="hint" id="kpiHint">标准压力测试</span></h3>
+        <div id="kpiGrid" class="kpi-grid"></div>
+      </section>
+
+      <section class="panel">
+        <h3><span class="ico">📈</span>实时趋势<span class="hint">按模拟时间每秒采样</span></h3>
+        <div class="charts">
+          <div class="chart-box"><canvas id="chartThroughput"></canvas></div>
+          <div class="chart-box"><canvas id="chartBacklog"></canvas></div>
+          <div class="chart-box"><canvas id="chartUtil"></canvas></div>
+        </div>
+      </section>
+
+      <section class="panel inspector-panel">
+        <h3><span class="ico">🔍</span>机器人检查<span class="hint">点击地图上的机器人</span></h3>
+        <div id="inspector" class="inspector empty">点击地图中的任意机器人，查看编号、电量、当前任务、目标位置、规划路径、累计移动距离及等待时间。</div>
+      </section>
+
+      <section class="panel log-panel">
+        <h3><span class="ico">📋</span>事件日志<span class="hint" id="eventCount">0 条</span></h3>
+        <div id="eventLog" class="event-log"></div>
+      </section>
+
+      <section class="panel export-panel">
+        <h3><span class="ico">💾</span>数据导出与报告</h3>
+        <div class="export-bar">
+          <button id="btnReport" class="btn accent small">📄 最终统计报告</button>
+          <button id="btnExportFull" class="btn small">完整记录 JSON</button>
+          <button id="btnExportOrders" class="btn small">订单 CSV</button>
+          <button id="btnExportTrace" class="btn small">轨迹 CSV</button>
+          <button id="btnExportEvents" class="btn small">事件 CSV</button>
+        </div>
+      </section>
+    </aside>
+  </main>
+</div>
+
+<!-- ================= 最终报告弹窗 ================= -->
+<div id="reportModal" class="modal hidden">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2 id="reportTitle">300 秒标准压力测试 · 最终统计报告</h2>
+      <button id="btnCloseReport" class="btn small">✕ 关闭</button>
+    </div>
+    <div id="reportBody" class="modal-body"></div>
+    <div class="modal-foot">
+      <button id="btnReportExportFull" class="btn accent small">导出完整记录 JSON</button>
+      <button id="btnReportExportSummary" class="btn small">导出统计报告 JSON</button>
+      <button id="btnReportExportOrders" class="btn small">导出订单 CSV</button>
+      <button id="btnReportExportTrace" class="btn small">导出轨迹 CSV</button>
+      <button id="btnReportExportEvents" class="btn small">导出事件 CSV</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="js/rng.js"></script>
+<script src="js/grid.js"></script>
+<script src="js/pathfinding.js"></script>
+<script src="js/pibt.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/exporter.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>矩阵仓储 · AMR 智能调度台</title>
+<link rel="stylesheet" href="style.css">
+<header>
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#49e4ca" stroke-width="3"><path d="M20 3 36 12 20 21 4 12Z M4 19 20 28 36 19 M4 26 20 35 36 26"/></svg>
+<h1>矩阵仓储<small>AMR 智能调度台</small></h1>
+<nav><button id="standard" class="on">标准压力测试</button><button id="free">自由实验</button></nav>
+<span class="grow"></span><span id="status"></span><button id="export">↓　导出记录</button>
+</header>
+<main>
+<section class="toolbar">
+<b id="clock">00:00.00</b><span id="limit"> / 05:00</span>
+<button id="play" class="primary">▶　开始测试</button><button id="step">▷|　单步</button><button id="reset">↺　重新开始</button>
+<nav id="speeds"></nav><span class="grow"></span><button id="fast">»　快速跑完 300 秒</button>
+<div id="tools" hidden><button id="wall">编辑障碍</button> <button id="add">＋10 单</button> <button id="disable">停用</button></div>
+</section>
+<section id="kpis"></section>
+<div class="layout">
+<section class="map">
+<div class="heading"><h2>仓库全景</h2><small>60 × 30</small><span class="grow"></span>
+<label><input type="checkbox" id="grid" checked>网格</label><label><input type="checkbox" id="paths">路径</label><label><input type="checkbox" id="heat">拥堵热力</label>
+<button id="minus">−</button><button id="plus">＋</button><button id="fit">全景</button></div>
+<canvas id="floor"></canvas>
+<div class="legend" id="legend"></div>
+</section>
+<aside>
+<section><div class="heading"><h2>机器人详情</h2><span class="grow"></span><select id="bot"></select></div><div id="detail"></div></section>
+<section><div class="heading"><h2>车队监控</h2><span class="grow"></span><small>50 台</small></div><div id="fleet"></div></section>
+<section><div class="heading"><h2>运行统计</h2></div><div id="metrics"></div></section>
+</aside>
+<section class="trends" id="trends"></section>
+<section><div class="heading"><h2>事件日志</h2><span class="grow"></span><small id="count"></small></div><div id="events"></div></section>
+</div>
+</main>
+<dialog id="report"><div class="heading"><h2>标准压力测试报告</h2><span class="grow"></span><button onclick="this.closest('dialog').close()">关闭</button></div><div id="summary"></div><button class="primary" id="save">↓　导出完整 JSON</button></dialog>
+<script src="planner.js"></script><script src="dispatch.js"></script><script src="engine.js"></script>
+<script src="render.js"></script><script src="app.js"></script>
+</html>

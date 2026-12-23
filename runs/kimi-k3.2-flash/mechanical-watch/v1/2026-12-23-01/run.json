@@ -1,0 +1,29 @@
+{
+  "model_id": "kimi-k3.2-flash",
+  "model_version": "K3.2 Flash",
+  "client": null,
+  "task_id": "mechanical-watch",
+  "task_version": "v1",
+  "task_commit": null,
+  "run_id": "2026-12-23-01",
+  "started_at": null,
+  "received_date": "2026-12-23",
+  "environment": {
+    "os": null,
+    "device": null
+  },
+  "settings": {
+    "thinking_mode": null
+  },
+  "elapsed_s": null,
+  "tokens": null,
+  "cost": null,
+  "currency": null,
+  "followups": null,
+  "status": "delivered",
+  "verification": "partial",
+  "score": null,
+  "score_max": null,
+  "notes": "公开网页原始快照已归档；视觉实际录屏尚待统一。",
+  "metrics": null
+}

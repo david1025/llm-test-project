@@ -1,0 +1,7 @@
+{
+  "model_id": "hy4",
+  "display_name": "Hy4",
+  "model_version": "4",
+  "official_url": null,
+  "notes": "模型标签按用户提供的测试记录；实际推理配置见单次运行。"
+}

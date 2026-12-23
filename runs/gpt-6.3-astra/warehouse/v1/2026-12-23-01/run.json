@@ -1,0 +1,89 @@
+{
+  "model_id": "gpt-6.3-astra",
+  "model_version": "6.3 Astra",
+  "client": null,
+  "task_id": "warehouse",
+  "task_version": "v1",
+  "task_commit": null,
+  "run_id": "2026-12-23-01",
+  "started_at": null,
+  "received_date": "2026-12-23",
+  "environment": {
+    "os": null,
+    "device": null
+  },
+  "settings": {
+    "thinking_mode": "medium"
+  },
+  "elapsed_s": null,
+  "tokens": null,
+  "cost": null,
+  "currency": null,
+  "followups": null,
+  "status": "delivered",
+  "verification": "passed_core",
+  "score": null,
+  "score_max": null,
+  "notes": "Medium；两次原引擎复现711单，与原始记录字节相同。",
+  "metrics": {
+    "generated": 1080,
+    "verified_completed": 711,
+    "completion_rate_pct": 65.83333333333333,
+    "avg_completion_seconds": 41.56258790436006,
+    "p95_completion_seconds": 154.75,
+    "longest_uncompleted_wait_seconds": 239,
+    "total_distance_cells": 43430,
+    "distance_per_completed_order": 61.082981715893105,
+    "avg_final_battery_pct": 58.268,
+    "charge_robot_steps": 2500,
+    "charge_gain_percentage_points": 3125.0,
+    "depleted_robots": [],
+    "fault_recovery_first_move_seconds": {
+      "3": 0.25,
+      "12": 0.25,
+      "21": 0.25,
+      "34": 0.25,
+      "47": 0.25
+    },
+    "phase_snapshots": [
+      {
+        "time": 0.0,
+        "generated": 0,
+        "completed": 0,
+        "backlog": 0
+      },
+      {
+        "time": 60.0,
+        "generated": 120,
+        "completed": 83,
+        "backlog": 37
+      },
+      {
+        "time": 120.0,
+        "generated": 720,
+        "completed": 280,
+        "backlog": 440
+      },
+      {
+        "time": 180.0,
+        "generated": 840,
+        "completed": 446,
+        "backlog": 394
+      },
+      {
+        "time": 240.0,
+        "generated": 960,
+        "completed": 576,
+        "backlog": 384
+      },
+      {
+        "time": 300.0,
+        "generated": 1080,
+        "completed": 711,
+        "backlog": 369
+      }
+    ],
+    "empty_distance_cells": 21345,
+    "minimum_battery_pct": 4.0
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "errors": {},
+  "examples": {},
+  "metrics": {
+    "generated": 1080,
+    "verified_completed": 609,
+    "completion_rate_pct": 56.388888888888886,
+    "avg_completion_seconds": 45.072249589490966,
+    "p95_completion_seconds": 168,
+    "longest_uncompleted_wait_seconds": 240,
+    "total_distance_cells": 37263,
+    "distance_per_completed_order": 61.1871921182266,
+    "avg_final_battery_pct": 60.4188,
+    "charge_robot_steps": 1994,
+    "charge_gain_percentage_points": 2492.5,
+    "depleted_robots": [],
+    "fault_recovery_first_move_seconds": {
+      "3": 0.25,
+      "21": 0.25,
+      "34": 0.25,
+      "12": 0.5,
+      "47": 1.5
+    },
+    "phase_snapshots": [
+      {
+        "time": 0.0,
+        "generated": 0,
+        "completed": 0,
+        "backlog": 0
+      },
+      {
+        "time": 60.0,
+        "generated": 120,
+        "completed": 78,
+        "backlog": 42
+      },
+      {
+        "time": 120.0,
+        "generated": 720,
+        "completed": 234,
+        "backlog": 486
+      },
+      {
+        "time": 180.0,
+        "generated": 840,
+        "completed": 374,
+        "backlog": 466
+      },
+      {
+        "time": 240.0,
+        "generated": 960,
+        "completed": 488,
+        "backlog": 472
+      },
+      {
+        "time": 300.0,
+        "generated": 1080,
+        "completed": 609,
+        "backlog": 471
+      }
+    ]
+  },
+  "trace_state_records": 60050,
+  "limitations": [
+    "Verifies exported trace, orders, geometry, energy, custody, pickup/drop timing and sampled fault/closure states; not a proof against fabricated logs or hidden look-ahead.",
+    "State-based recovery latency is time to first movement after 240s, not full recovery of throughput.",
+    "UI, speed controls, and actual wall-clock compute time require same-device separate tests."
+  ],
+  "input_sha256": "efd177f9b99c75cfc654d21e9ca9723a5d3ebaf4aa13400f87b4e69bcfc55a45"
+}

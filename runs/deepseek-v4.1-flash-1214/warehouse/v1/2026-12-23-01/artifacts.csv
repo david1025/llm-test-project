@@ -1,0 +1,15 @@
+kind,filename,sha256,size_bytes,storage,public_url,notes
+source,output/js/app.js,2124b8dd1f35ff6c31df41f3c80e6f614d4a51d206baa924500ac6f03c2a73f7,34578,embedded,,原始文件，未修改
+source,output/js/charts.js,89cc607087f1113a47d155648195fd1dafa0a39f10c0593ae927c49f952f69a6,4373,embedded,,原始文件，未修改
+source,output/js/engine.js,4d8e9a8bcb06257566d20aa71fb3128c95c1b1a8f9562d6cd004a9365b2c417c,42744,embedded,,原始文件，未修改
+source,output/js/exporter.js,7e025fdb66141aa820ec6ebecdaaf71af9c77eba13464186eb72f4654d644b4b,3941,embedded,,原始文件，未修改
+source,output/js/grid.js,b7ca09eb83538d69ef4030319dfa088853fb447abb3712fab098589f65bb0991,4465,embedded,,原始文件，未修改
+source,output/js/pathfinding.js,5b25696d3d93e1eed5bb554dd67648bbde55485d3f08629f398bc6e6ebe88670,3372,embedded,,原始文件，未修改
+source,output/js/pibt.js,fc6e2728d0d3fc60335aab7ff4447538da4236667c34e6a18d327bba41950e19,5247,embedded,,原始文件，未修改
+source,output/js/renderer.js,bcb2c195a71b1b2edc7823c81b5b96c429816a6b1bd96bfc706ea12ee5437cc4,19207,embedded,,原始文件，未修改
+source,output/js/rng.js,fca6d3c553c74abb0a847beac29140d96c62ce8e14375f17b6ed9392874938d1,1230,embedded,,原始文件，未修改
+source,output/css/style.css,36002ff9cae9464a01d2f51c99a6b10f6ab8fa15f8ab5aa07d854c7dceb58f61,17428,embedded,,原始文件，未修改
+source,output/tools/run-headless.js,2668eba5b63e1f6a5e943349cc7c3f61cfc62386243a5580fd394aa1ebc6f119,4348,embedded,,原始文件，未修改
+source,output/tools/verify.js,3e95114d8da9ed385cbb088acbef62f64f2f6ca3db3e7af5dcdbe82d92bdedf2,24396,embedded,,原始文件，未修改
+source,output/index.html,f91055aa04949d55422d87e2116d0cd2e124467fbc83bcdaca6d457157a605c4,8182,embedded,,原始文件，未修改
+original_project_zip,warehouse-robot-sim.zip,d4ba90afdb68c2896debf311d1e771c3ea5ce97eaeb09ba90d32937ef5b37b05,1001921,archived_pending_release,,保留原件；Mac元数据不进入Git

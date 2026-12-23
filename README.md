@@ -19,4 +19,10 @@
 4. 公开内容不包含凭证、私有资料、未公开盲测答案、个人环境路径。大文件后续由经授权的 Releases 或对象存储提供，不将内部下载地址放进公开仓库。
 5. 测试状态明确区分已验证、部分验证、未验证、失败。生成耗时、成本和思考强度若未知保持空值。
 
-项目建立中；版本化题库与历史记录会陆续补充。
+## 当前实测
+- [第一期历史混元](reports/001-hunyuan-flash/README.md)
+- [第二期 Kimi K3.2 Flash / DeepSeek / GPT](reports/002-kimi-flash/README.md)
+- [仓库实测排行榜（609 / 694 / 711）](leaderboard/by-task/warehouse-v1.csv)
+- [独立验收脚本与完整记录复现](tools/validators/README.md)
+
+题库与结果持续更新。

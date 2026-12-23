@@ -1,0 +1,14 @@
+kind,filename,sha256,size_bytes,storage,public_url,notes
+source,output/README.md,45d7548eaa6a365561760345bc9f7c10539bf79814af63ee144257398bf9f2c8,5609,embedded,,原始文件，未修改
+source,output/app.js,10a1239e32f5e7119da6bf8a9ddf19c4069412b31c0837ca9b584ffdd2552173,6402,embedded,,原始文件，未修改
+source,output/build.cjs,c73d712adf778d67f260f74c96033d4f3a5fb3b15b40afa73b169b218e99291a,356,embedded,,原始文件，未修改
+source,output/dispatch.js,23334efa45cb9d1593793e0dc9a2906eab4efa51c6728e87c026229cb06b2ab2,1378,embedded,,原始文件，未修改
+source,output/engine.js,a5965ea8b0791df1da11a55acd45437e123bb9cbfbb1a46d7b813def9d9f5a79,4950,embedded,,原始文件，未修改
+source,output/index.html,f1557170495ee81583bf24f26eb6fb99f7dd95464f545044236ff07b00b26287,2734,embedded,,原始文件，未修改
+source,output/planner.js,740a212b64f9a93cac47e80095168e5abdbfc59c350b3c481c2c439e9a8611df,2818,embedded,,原始文件，未修改
+source,output/render.js,e21be67402f146381823abe77ca0544d0249d569ed1cbeff3ab45da2741bfbf0,5217,embedded,,原始文件，未修改
+source,output/run.cjs,5684b993b11527e68ed7638ed53de40f61c88e375611207bd0b238cd7add13ea,407,embedded,,原始文件，未修改
+source,output/scenarios.cjs,ebfc3784c9cc5afdfe0b009ef8b393bf64b3a4b4d875bdfff4a5326a6df1daa5,1236,embedded,,原始文件，未修改
+source,output/style.css,c2fb27a1486ddae89d5d702bb3e32ac67e46751e1f9b79951f3f842ffdad0a01,4581,embedded,,原始文件，未修改
+source,output/verify.cjs,dfc699118223a97b3e4c325a7d2a33b124352f0c14eacf6302e52fb2d9e11d30,4002,embedded,,原始文件，未修改
+source,output/warehouse.html,d63f510893505e9df760abc040dd18eec48086652af95c0e7e26b80c826e2422,27975,embedded,,原始文件，未修改

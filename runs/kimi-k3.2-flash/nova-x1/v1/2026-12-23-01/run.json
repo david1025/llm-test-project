@@ -1,0 +1,28 @@
+{
+  "model_id": "kimi-k3.2-flash",
+  "model_version": "K3.2 Flash",
+  "client": null,
+  "task_id": "nova-x1",
+  "task_version": "v1",
+  "task_commit": null,
+  "run_id": "2026-12-23-01",
+  "started_at": null,
+  "received_date": "2026-12-23",
+  "environment": {
+    "os": null,
+    "device": null
+  },
+  "settings": {
+    "thinking_mode": null
+  },
+  "elapsed_s": null,
+  "tokens": null,
+  "cost": null,
+  "currency": null,
+  "followups": null,
+  "status": "delivered",
+  "verification": "partial",
+  "score": null,
+  "score_max": null,
+  "notes": "成片规格和解码检查通过；原始源代码未取得；音轨听感与素材授权未独立确认。"
+}

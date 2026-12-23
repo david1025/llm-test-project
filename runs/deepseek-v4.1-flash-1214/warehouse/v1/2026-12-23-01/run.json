@@ -1,0 +1,89 @@
+{
+  "model_id": "deepseek-v4.1-flash-1214",
+  "model_version": "1214",
+  "client": null,
+  "task_id": "warehouse",
+  "task_version": "v1",
+  "task_commit": null,
+  "run_id": "2026-12-23-01",
+  "started_at": null,
+  "received_date": "2026-12-23",
+  "environment": {
+    "os": null,
+    "device": null
+  },
+  "settings": {
+    "thinking_mode": null
+  },
+  "elapsed_s": null,
+  "tokens": null,
+  "cost": null,
+  "currency": null,
+  "followups": null,
+  "status": "delivered",
+  "verification": "passed_core",
+  "score": null,
+  "score_max": null,
+  "notes": "两次原引擎复现694单，与原始记录字节相同。",
+  "metrics": {
+    "generated": 1080,
+    "verified_completed": 694,
+    "completion_rate_pct": 64.25925925925927,
+    "avg_completion_seconds": 43.375,
+    "p95_completion_seconds": 166.25,
+    "longest_uncompleted_wait_seconds": 240,
+    "total_distance_cells": 42794,
+    "distance_per_completed_order": 61.6628242074928,
+    "avg_final_battery_pct": 43.6156,
+    "charge_robot_steps": 1878,
+    "charge_gain_percentage_points": 2316.06,
+    "depleted_robots": [],
+    "fault_recovery_first_move_seconds": {
+      "3": 0.25,
+      "12": 0.25,
+      "21": 0.25,
+      "34": 0.25,
+      "47": 0.25
+    },
+    "phase_snapshots": [
+      {
+        "time": 0.0,
+        "generated": 0,
+        "completed": 0,
+        "backlog": 0
+      },
+      {
+        "time": 60.0,
+        "generated": 120,
+        "completed": 83,
+        "backlog": 37
+      },
+      {
+        "time": 120.0,
+        "generated": 720,
+        "completed": 269,
+        "backlog": 451
+      },
+      {
+        "time": 180.0,
+        "generated": 840,
+        "completed": 425,
+        "backlog": 415
+      },
+      {
+        "time": 240.0,
+        "generated": 960,
+        "completed": 559,
+        "backlog": 401
+      },
+      {
+        "time": 300.0,
+        "generated": 1080,
+        "completed": 694,
+        "backlog": 386
+      }
+    ],
+    "empty_distance_cells": 21819,
+    "minimum_battery_pct": 2.56
+  }
+}

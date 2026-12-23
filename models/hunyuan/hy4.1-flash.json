@@ -1,0 +1,7 @@
+{
+  "model_id": "hy4.1-flash",
+  "display_name": "Hy4.1 Flash",
+  "model_version": "4.1 Flash",
+  "official_url": null,
+  "notes": "模型标签按用户提供的测试记录；实际推理配置见单次运行。"
+}

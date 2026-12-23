@@ -1,0 +1,87 @@
+[
+  {
+    "test": "original",
+    "expected_pass": true,
+    "actual_pass": true,
+    "ok": true,
+    "errors": {}
+  },
+  {
+    "test": "collision",
+    "expected_pass": false,
+    "actual_pass": false,
+    "ok": true,
+    "errors": {
+      "overlap": 1,
+      "illegal_motion": 2,
+      "movement_energy": 2
+    }
+  },
+  {
+    "test": "teleport",
+    "expected_pass": false,
+    "actual_pass": false,
+    "ok": true,
+    "errors": {
+      "illegal_motion": 2,
+      "movement_energy": 2
+    }
+  },
+  {
+    "test": "order_sequence_changed",
+    "expected_pass": false,
+    "actual_pass": false,
+    "ok": true,
+    "errors": {
+      "fixed_order_sequence": 1
+    }
+  },
+  {
+    "test": "order_loss",
+    "expected_pass": false,
+    "actual_pass": false,
+    "ok": true,
+    "errors": {
+      "order_count": 1
+    }
+  },
+  {
+    "test": "battery_faked",
+    "expected_pass": false,
+    "actual_pass": false,
+    "ok": true,
+    "errors": {
+      "stationary_energy": 2
+    }
+  },
+  {
+    "test": "fake_completion",
+    "expected_pass": false,
+    "actual_pass": false,
+    "ok": true,
+    "errors": {
+      "completion_time": 1,
+      "unexplained_task_release": 1,
+      "completed_counter": 1142
+    }
+  },
+  {
+    "test": "fault_move",
+    "expected_pass": false,
+    "actual_pass": false,
+    "ok": true,
+    "errors": {
+      "movement_energy": 2,
+      "fault_motion_or_energy": 2
+    }
+  },
+  {
+    "test": "incomplete_trace",
+    "expected_pass": false,
+    "actual_pass": false,
+    "ok": true,
+    "errors": {
+      "trace_length": 1
+    }
+  }
+]

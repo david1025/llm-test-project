@@ -1,0 +1,19 @@
+﻿model,time,generated,completed,backlog
+Kimi K3.2 Flash,0.0,0,0,0
+Kimi K3.2 Flash,60.0,120,78,42
+Kimi K3.2 Flash,120.0,720,234,486
+Kimi K3.2 Flash,180.0,840,374,466
+Kimi K3.2 Flash,240.0,960,488,472
+Kimi K3.2 Flash,300.0,1080,609,471
+DeepSeek V4.1 Flash 1214,0.0,0,0,0
+DeepSeek V4.1 Flash 1214,60.0,120,83,37
+DeepSeek V4.1 Flash 1214,120.0,720,269,451
+DeepSeek V4.1 Flash 1214,180.0,840,425,415
+DeepSeek V4.1 Flash 1214,240.0,960,559,401
+DeepSeek V4.1 Flash 1214,300.0,1080,694,386
+GPT-6.3 Astra Medium,0.0,0,0,0
+GPT-6.3 Astra Medium,60.0,120,83,37
+GPT-6.3 Astra Medium,120.0,720,280,440
+GPT-6.3 Astra Medium,180.0,840,446,394
+GPT-6.3 Astra Medium,240.0,960,576,384
+GPT-6.3 Astra Medium,300.0,1080,711,369

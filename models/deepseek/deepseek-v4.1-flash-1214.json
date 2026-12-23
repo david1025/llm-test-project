@@ -1,0 +1,7 @@
+{
+  "model_id": "deepseek-v4.1-flash-1214",
+  "display_name": "DeepSeek V4.1 Flash 1214",
+  "model_version": "1214",
+  "official_url": null,
+  "notes": "模型标签按用户提供的测试记录；实际推理配置见单次运行。"
+}

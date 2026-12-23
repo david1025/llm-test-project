@@ -1,0 +1,28 @@
+{
+  "model_id": null,
+  "model_version": null,
+  "client": null,
+  "task_id": null,
+  "task_version": "v1",
+  "task_commit": null,
+  "run_id": null,
+  "started_at": null,
+  "received_date": null,
+  "environment": {
+    "os": null,
+    "device": null
+  },
+  "settings": {
+    "thinking_mode": null
+  },
+  "elapsed_s": null,
+  "tokens": null,
+  "cost": null,
+  "currency": null,
+  "followups": null,
+  "status": "not_run",
+  "verification": "not_run",
+  "score": null,
+  "score_max": null,
+  "notes": null
+}

@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "errors": {},
+  "examples": {},
+  "metrics": {
+    "generated": 1080,
+    "verified_completed": 694,
+    "completion_rate_pct": 64.25925925925927,
+    "avg_completion_seconds": 43.375,
+    "p95_completion_seconds": 166.25,
+    "longest_uncompleted_wait_seconds": 240,
+    "total_distance_cells": 42794,
+    "distance_per_completed_order": 61.6628242074928,
+    "avg_final_battery_pct": 43.6156,
+    "charge_robot_steps": 1878,
+    "charge_gain_percentage_points": 2316.06,
+    "depleted_robots": [],
+    "fault_recovery_first_move_seconds": {
+      "3": 0.25,
+      "12": 0.25,
+      "21": 0.25,
+      "34": 0.25,
+      "47": 0.25
+    },
+    "phase_snapshots": [
+      {
+        "time": 0.0,
+        "generated": 0,
+        "completed": 0,
+        "backlog": 0
+      },
+      {
+        "time": 60.0,
+        "generated": 120,
+        "completed": 83,
+        "backlog": 37
+      },
+      {
+        "time": 120.0,
+        "generated": 720,
+        "completed": 269,
+        "backlog": 451
+      },
+      {
+        "time": 180.0,
+        "generated": 840,
+        "completed": 425,
+        "backlog": 415
+      },
+      {
+        "time": 240.0,
+        "generated": 960,
+        "completed": 559,
+        "backlog": 401
+      },
+      {
+        "time": 300.0,
+        "generated": 1080,
+        "completed": 694,
+        "backlog": 386
+      }
+    ],
+    "empty_distance_cells": 21819,
+    "minimum_battery_pct": 2.56
+  },
+  "trace_state_records": 60050,
+  "limitations": [
+    "Verifies exported trace, orders, geometry, energy, custody, pickup/drop timing and sampled fault/closure states; not a proof against fabricated logs or hidden look-ahead.",
+    "State-based recovery latency is time to first movement after 240s, not full recovery of throughput.",
+    "UI, speed controls, and actual wall-clock compute time require same-device separate tests.",
+    "DS exports 1200 post-step states (60000 records), not initial t=0. Initial 50 records reconstructed from prompt and source reset; per-tick generated/completed counts derived from orders, actual per-second timeline and final report cross-checked."
+  ],
+  "original_report_crosschecks": [],
+  "input_sha256": "5a38a545a14c5ff71638b49f908fb19dacbee0fad20b67fffc802d439ff73edb",
+  "actual_exported_trace_state_records": 60000
+}

@@ -1,0 +1,87 @@
+{
+  "model_id": "kimi-k3.2-flash",
+  "model_version": "K3.2 Flash",
+  "client": null,
+  "task_id": "warehouse",
+  "task_version": "v1",
+  "task_commit": null,
+  "run_id": "2026-12-23-01",
+  "started_at": null,
+  "received_date": "2026-12-23",
+  "environment": {
+    "os": null,
+    "device": null
+  },
+  "settings": {
+    "thinking_mode": null
+  },
+  "elapsed_s": null,
+  "tokens": null,
+  "cost": null,
+  "currency": null,
+  "followups": null,
+  "status": "delivered",
+  "verification": "passed_core",
+  "score": null,
+  "score_max": null,
+  "notes": "独立验收609/1080；公开分享页原件归档，快速运行复现。",
+  "metrics": {
+    "generated": 1080,
+    "verified_completed": 609,
+    "completion_rate_pct": 56.388888888888886,
+    "avg_completion_seconds": 45.072249589490966,
+    "p95_completion_seconds": 168,
+    "longest_uncompleted_wait_seconds": 240,
+    "total_distance_cells": 37263,
+    "distance_per_completed_order": 61.1871921182266,
+    "avg_final_battery_pct": 60.4188,
+    "charge_robot_steps": 1994,
+    "charge_gain_percentage_points": 2492.5,
+    "depleted_robots": [],
+    "fault_recovery_first_move_seconds": {
+      "3": 0.25,
+      "21": 0.25,
+      "34": 0.25,
+      "12": 0.5,
+      "47": 1.5
+    },
+    "phase_snapshots": [
+      {
+        "time": 0.0,
+        "generated": 0,
+        "completed": 0,
+        "backlog": 0
+      },
+      {
+        "time": 60.0,
+        "generated": 120,
+        "completed": 78,
+        "backlog": 42
+      },
+      {
+        "time": 120.0,
+        "generated": 720,
+        "completed": 234,
+        "backlog": 486
+      },
+      {
+        "time": 180.0,
+        "generated": 840,
+        "completed": 374,
+        "backlog": 466
+      },
+      {
+        "time": 240.0,
+        "generated": 960,
+        "completed": 488,
+        "backlog": 472
+      },
+      {
+        "time": 300.0,
+        "generated": 1080,
+        "completed": 609,
+        "backlog": 471
+      }
+    ]
+  }
+}

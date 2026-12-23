@@ -1,0 +1,7 @@
+{
+  "model_id": "kimi-k3.2-flash",
+  "display_name": "Kimi K3.2 Flash",
+  "model_version": "K3.2 Flash",
+  "official_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+  "notes": "模型标签按用户提供的测试记录；实际推理配置见单次运行。"
+}

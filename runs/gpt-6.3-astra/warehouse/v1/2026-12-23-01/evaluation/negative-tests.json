@@ -1,0 +1,60 @@
+{
+  "collision": {
+    "rejected": true,
+    "errors": {
+      "overlap": 1,
+      "illegal_motion": 2
+    },
+    "report_errors": [
+      [
+        "reported_metric",
+        [
+          "distance",
+          43430,
+          43432
+        ]
+      ]
+    ]
+  },
+  "fake_completion": {
+    "rejected": true,
+    "errors": {
+      "completion_time": 1,
+      "unexplained_task_release": 1,
+      "completed_counter": 1181
+    },
+    "report_errors": [
+      [
+        "series_backlog",
+        5
+      ],
+      [
+        "series_rate",
+        5
+      ],
+      [
+        "series_backlog",
+        6
+      ]
+    ]
+  },
+  "fake_battery": {
+    "rejected": true,
+    "errors": {
+      "movement_energy": 2
+    },
+    "report_errors": []
+  },
+  "wrong_rng": {
+    "rejected": true,
+    "errors": {
+      "fixed_order_sequence": 1
+    },
+    "report_errors": [
+      [
+        "coordinates",
+        1
+      ]
+    ]
+  }
+}

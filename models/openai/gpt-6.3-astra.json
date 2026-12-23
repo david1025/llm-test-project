@@ -1,0 +1,7 @@
+{
+  "model_id": "gpt-6.3-astra",
+  "display_name": "GPT-6.3 Astra",
+  "model_version": "6.3 Astra",
+  "official_url": null,
+  "notes": "模型标签按用户提供的测试记录；实际推理配置见单次运行。"
+}

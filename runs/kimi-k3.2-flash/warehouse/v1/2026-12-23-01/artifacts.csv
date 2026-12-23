@@ -1,0 +1,5 @@
+kind,filename,sha256,size_bytes,storage,public_url,notes
+original_share_page,original.html,,,public_source,https://4msxz2h8dcdqf.doubao.link/app/app_17mhbb4na51,平台页面链接
+source,output/engine.cjs,e0a798b595081e338d464e0935fbc7a1f8951d0cff61dd08f43ab582bd79fc9f,69329,embedded,,原始文件，未修改
+source,output/run.cjs,efd330cae28f73057b72d3d23019d13cc926872be0111ad0c3c9c153128e76bd,900,embedded,,原始文件，未修改
+original_share_snapshot,original.html,b657fe0eb2ecf5e12278a3f3a19bc638f705322defc041a38b7cc282cf0b7a01,193938,archived_pending_release,,平台包装不转载

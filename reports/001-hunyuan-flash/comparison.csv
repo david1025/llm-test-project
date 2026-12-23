@@ -1,0 +1,10 @@
+model,task,run_path,artifact,sha256,bytes,verification,public_url
+Hy4.1 Flash,pelican-bike,../../runs/hy4.1-flash/pelican-bike/v1/2026-12-22-01/README.md,01-混元-鹈鹕骑自行车.mp4,7056603f4c8b670b3162bf4c155c84c1d00ea73b1823fcaffc3f181a54346f70,4274898,partial,
+Hy4,pelican-bike,../../runs/hy4/pelican-bike/v1/2026-12-22-01/README.md,06-Hy4-鹈鹕骑自行车.mp4,230edbc66251177b4d4fe4a0b722577a1b0c8196e38bc8b4ba559f79014515dd,1738443,partial,
+Hy4.1 Flash,solar-system,../../runs/hy4.1-flash/solar-system/v1/2026-12-22-01/README.md,02-混元-3D太阳系.mp4,2d941e2eda7e0ad40545cb76aa0e3f28a99eee22797a367e179a0c4da1908f39,15077381,partial,
+Hy4,solar-system,../../runs/hy4/solar-system/v1/2026-12-22-01/README.md,07-Hy4-3D太阳系.mp4,d4fa3706b2c1bd3d49229f30c5bac014386b1f886146ad7c924a2088c8e22f1f,14995180,partial,
+DeepSeek V4.1 Flash 1214,solar-system,../../runs/deepseek-v4.1-flash-1214/solar-system/v1/2026-12-22-01/README.md,08-DeepSeek-1214-3D太阳系.mp4,c0c05306767c3cfa0b5444a505f3cc2fb19875434a49a222c2ac00f90cb6a7ab,13913717,partial,
+Hy4.1 Flash,nova-x1,../../runs/hy4.1-flash/nova-x1/v1/2026-12-22-01/README.md,03-混元-NOVA-X1.mp4,7a9a4452d2d70c51c76b7749a53556048aaa86bce364015c9e434e9d84e3ba3c,45471622,partial,
+Hy4,nova-x1,../../runs/hy4/nova-x1/v1/2026-12-22-01/README.md,09-Hy4-NOVA-X1-高清发布版.mp4,72fd7339c7b275bada6d212cbd43525c484f93304542c3254b4e7679e437faa9,92428762,partial,
+DeepSeek V4.1 Flash 1214,nova-x1,../../runs/deepseek-v4.1-flash-1214/nova-x1/v1/2026-12-22-01/README.md,04-DeepSeek-1214-NOVA-X1.mp4,f7ed450442e66c6ccc87feab7f942799226a058c90bdbc28eeeee7d69041d2ed,119380077,partial,
+GPT-6.3 Astra,nova-x1,../../runs/gpt-6.3-astra/nova-x1/v1/2026-12-22-01/README.md,05-GPT-6.3-Astra-Medium-NOVA-X1.mp4,494b8ba5863daadaece3c4cd996abf47d8492d301bf16b83f8454237cef39c9e,72690594,partial,

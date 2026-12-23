@@ -1,0 +1,73 @@
+{
+  "overlap": {
+    "rejected": true,
+    "errors": {
+      "overlap": 1,
+      "movement_energy": 2
+    },
+    "crosschecks": [
+      [
+        "reported_metric",
+        [
+          "totalRobotMoves",
+          42794,
+          42796
+        ]
+      ]
+    ]
+  },
+  "fake_completion": {
+    "rejected": true,
+    "errors": {
+      "completion_time": 1,
+      "unexplained_task_release": 1,
+      "completed_counter": 1181
+    },
+    "crosschecks": [
+      [
+        "timeline_count",
+        [
+          20,
+          10,
+          0,
+          10,
+          1
+        ]
+      ],
+      [
+        "timeline_count",
+        [
+          24,
+          12,
+          0,
+          12,
+          1
+        ]
+      ],
+      [
+        "timeline_count",
+        [
+          28,
+          14,
+          0,
+          14,
+          1
+        ]
+      ]
+    ]
+  },
+  "fake_battery": {
+    "rejected": true,
+    "errors": {
+      "movement_energy": 2
+    },
+    "crosschecks": []
+  },
+  "wrong_order": {
+    "rejected": true,
+    "errors": {
+      "fixed_order_sequence": 1
+    },
+    "crosschecks": []
+  }
+}
