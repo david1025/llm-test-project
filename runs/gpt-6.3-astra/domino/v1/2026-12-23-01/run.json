@@ -1,0 +1,40 @@
+{
+  "model_id": "gpt-6.3-astra",
+  "model_version": "6.3 Astra",
+  "client": "ChatGPT 工作界面（截图所示）",
+  "task_id": "domino",
+  "task_version": "v1",
+  "task_commit": null,
+  "run_id": "2026-12-23-01",
+  "started_at": null,
+  "received_date": "2026-12-23",
+  "environment": {
+    "os": null,
+    "device": null
+  },
+  "settings": {
+    "thinking_mode": "medium"
+  },
+  "elapsed_s": 323,
+  "tokens": null,
+  "cost": null,
+  "currency": null,
+  "followups": null,
+  "status": "delivered",
+  "verification": "passed_core",
+  "score": null,
+  "score_max": null,
+  "notes": "独立运行原HTML中的Rapier0.17.3物理内核515块全倒；多处删牌断链。",
+  "elapsed_source": "用户提供截图：Worked for 5分钟23秒；单次交付耗时，客户端与思考强度不同，仅作参考。",
+  "metrics": {
+    "default_total": 515,
+    "default_fallen": 515,
+    "default_elapsed_sim_s": 60.325,
+    "no_trigger_fallen_12s": 0,
+    "one_gap_fallen": 4,
+    "two_gap_fallen": 4,
+    "lever_exit_removed_fallen": 40,
+    "lever_exit_removed_finale": 0,
+    "gravity_y_world_units": -60
+  }
+}

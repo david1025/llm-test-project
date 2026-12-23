@@ -1,3 +1,4 @@
-model,client,thinking,task_elapsed_seconds,dominoes,default_fallen,default_simulation_seconds,no_trigger_fallen_12s,single_gap_result,double_gap_fallen,core_trigger_removed_result,verification
-Kimi K3.2 Flash,豆包工作,high,5155,530,530,113,0,起点#111单块缺口可跨过；90秒406块倒且仍在推进,12,移除摆门触发#138，终章0/275,passed_core
-DeepSeek V4.1 Flash 1214,豆包工作,high,5799,319,319,89.38333333,0,起点#8单块缺口仅8块倒，未触发终章,8,移除上坡#90，终章0/211,passed_core
+model,client,thinking,task_elapsed_seconds,dominoes,default_fallen,default_simulation_seconds,no_trigger_fallen_12s,single_gap_result,double_gap_fallen,core_trigger_removed_result,verification,gravity_y_world_units,elapsed_caveat
+Kimi K3.2 Flash,豆包工作,high,5155,530,530,113,0,起点#111单块缺口可跨过；90秒406块倒且仍在推进,12,移除摆门触发#138，终章0/275,passed_core,-9.81,单次交付耗时；不同工具及思考强度，非官方速度。
+DeepSeek V4.1 Flash 1214,豆包工作,high,5799,319,319,89.38333333,0,起点#8单块缺口仅8块倒，未触发终章,8,移除上坡#90，终章0/211,passed_core,-9.81,单次交付耗时；不同工具及思考强度，非官方速度。
+GPT-6.3 Astra Medium,ChatGPT 工作界面（截图所示）,medium,323,515,515,60.325,0,起点#4单块缺口仅4块倒,4,移除连接段#40，螺旋0/344,passed_core,-60,单次交付耗时；不同工具及思考强度，非官方速度。

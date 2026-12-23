@@ -1,0 +1,7 @@
+set -e
+node_modules/.bin/esbuild app.js --bundle --minify --legal-comments=inline --outfile=bundle.js
+cat page bundle.js > ../outputs/Domino.html
+echo '</script></body></html>' >> ../outputs/Domino.html
+echo '<!--' >> ../outputs/Domino.html
+cat LICENSES.txt >> ../outputs/Domino.html
+echo '-->' >> ../outputs/Domino.html

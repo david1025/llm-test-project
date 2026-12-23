@@ -4,6 +4,7 @@ deepseek-v4.1-flash-1214,nova-x1,v1,2026-12-22-01,,delivered,partial,runs/deepse
 deepseek-v4.1-flash-1214,pelican-bike,v1,2026-12-23-01,,delivered,partial,runs/deepseek-v4.1-flash-1214/pelican-bike/v1/2026-12-23-01
 deepseek-v4.1-flash-1214,solar-system,v1,2026-12-22-01,,delivered,partial,runs/deepseek-v4.1-flash-1214/solar-system/v1/2026-12-22-01
 deepseek-v4.1-flash-1214,warehouse,v1,2026-12-23-01,,delivered,passed_core,runs/deepseek-v4.1-flash-1214/warehouse/v1/2026-12-23-01
+gpt-6.3-astra,domino,v1,2026-12-23-01,medium,delivered,passed_core,runs/gpt-6.3-astra/domino/v1/2026-12-23-01
 gpt-6.3-astra,mechanical-watch,v1,2026-12-23-01,medium,delivered,partial,runs/gpt-6.3-astra/mechanical-watch/v1/2026-12-23-01
 gpt-6.3-astra,nova-x1,v1,2026-12-22-01,medium,delivered,partial,runs/gpt-6.3-astra/nova-x1/v1/2026-12-22-01
 gpt-6.3-astra,pelican-bike,v1,2026-12-23-01,medium,delivered,partial,runs/gpt-6.3-astra/pelican-bike/v1/2026-12-23-01
