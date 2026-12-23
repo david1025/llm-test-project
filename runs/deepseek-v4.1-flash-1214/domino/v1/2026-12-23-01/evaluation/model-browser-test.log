@@ -1,0 +1,56 @@
+boot ms: 4512
+GL: {"renderer":"ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)","canvas":[1440,900]}
+shot 01-idle.png 5907ms
+idle stats {"state":"idle","paused":false,"speed":1,"follow":true,"toppled":0,"total":319,"removed":0,"time":0,"regions":{"ignite":{"toppled":0,"total":15},"descent":{"toppled":0,"total":24},"forkUpper":{"toppled":0,"total":17},"forkLower":{"toppled":0,"total":17},"merge":{"toppled":0,"total":1},"lever":{"toppled":0,"total":4},"ascent":{"toppled":0,"total":30},"vortex":{"toppled":0,"total":210},"core":{"toppled":0,"total":1}}}
+shot 02-hover.png 6319ms
+PASS  idle-remove-click  removed=1
+shot 03-removed.png 6993ms
+PASS  reset-after-remove  {"removed":0,"state":"idle"}
+PASS  interrupt-detected  state=done ascent={"toppled":12,"total":30} vortex=0 toppled=90
+shot 04-interrupted.png 11461ms
+PASS  reset-after-interrupt  removed=0 state=idle
+shot 05-armed.png 13143ms
+PASS  click-first-starts  state=running
+shot 06-ignite.png 15656ms
+shot 07-descent.png 19148ms
+PASS  pause-freezes-sim  t 8.83 -> 8.83
+shot 08b-paused.png 23077ms
+PASS  resume-continues  t 9.03 -> 9.54
+PASS  slowmo-0.25x  sim/wall = 0.256
+shot 08c-slowmo.png 26685ms
+shot 08-ball1.png 29078ms
+shot 09-fork.png 35419ms
+shot 10-lever.png 39257ms
+shot 11-ascent.png 45105ms
+shot 12-chute.png 57823ms
+shot 13-vortex-early.png 70940ms
+shot 14-vortex-mid.png 88271ms
+shot 15-vortex-late.png 102272ms
+final stats {"state":"done","paused":false,"speed":1,"follow":true,"toppled":319,"total":319,"removed":0,"time":89.38333333335054,"regions":{"ignite":{"toppled":15,"total":15},"descent":{"toppled":24,"total":24},"forkUpper":{"toppled":17,"total":17},"forkLower":{"toppled":17,"total":17},"merge":{"toppled":1,"total":1},"lever":{"toppled":4,"total":4},"ascent":{"toppled":30,"total":30},"vortex":{"toppled":210,"total":210},"core":{"toppled":1,"total":1}}}
+PASS  full-chain-complete  state=done toppled=319/319 time=89.4
+shot 16-finale.png 109003ms
+finale banner {"cls":"show","title":"AUREUM","sub":"黄金漩涡 · 全部骨牌依次倾倒","st":"319 / 319 块骨牌 · 链式时间 89.4 s"}
+PASS  finale-banner  show
+PASS  drag-rotates-camera  yaw 11.33 -> 12.20
+PASS  wheel-zooms  dist 27.5 -> 16.2
+shot 17-free-orbit.png 111876ms
+PASS  reset-button  {"state":"idle","toppled":0}
+PASS  reset-camera-home  dist=62.0 yaw=3.34
+ui after reset {"status":"待触发","pause":"❚❚ 暂停","followOn":true,"introHidden":false,"finale":"hide"}
+shot 18-reset-idle.png 114372ms
+PASS  follow-toggle-off  follow=false
+shot 19-free-overview-running.png 116368ms
+PASS  follow-stays-off-in-free-mode  
+PASS  follow-engages  follow=true dist=8.3 toppled=108
+shot 20-follow-mid.png 121436ms
+PASS  second-run-complete  state=done toppled=319/319
+shot 21-finale-second.png 138250ms
+
+=== timeline (simTime, toppled) ===
+1.1:3:running  2.3:9:running  3.7:15:running  4.9:15:running  6.4:15:running  7.6:15:running  8.8:15:running  9.9:19:running  11.8:28:running  13:33:running  14.4:38:running  15.7:49:running  16.9:61:running  18.1:69:running  19.3:75:running  20.7:78:running  21.9:78:running  23.1:81:running  24.5:86:running  25.7:91:running  27:98:running  28.2:103:running  29.4:108:running  30.8:108:running  32:108:running  33.2:108:running  34.4:108:running  35.6:108:running  36.8:108:running  38:108:running  39.3:108:running  40.5:108:running  41.7:108:running  42.7:108:running  43.9:108:running  45.1:108:running  46.3:111:running  47.5:117:running  48.7:122:running  50:128:running  51.2:134:running  52.4:140:running  53.6:145:running  54.8:151:running  56.2:158:running  57.4:164:running  58.6:170:running  59.8:175:running  61.1:181:running  62.3:187:running  63.5:193:running  64.7:199:running  65.9:205:running  67:210:running  68.3:216:running  69.5:222:running  70.7:228:running  72:234:running  73:239:running  74.2:244:running  75.4:250:running  76.6:256:running  77.8:262:running  79:268:running  80.2:274:running  81.4:280:running  82.6:286:running  83.9:292:running  85.1:298:running  86.3:304:running  87.4:309:running  88.5:315:running
+
+=== console errors/warnings ===
+(none)
+
+=== SUMMARY ===
+18/18 checks passed 

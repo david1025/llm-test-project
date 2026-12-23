@@ -1,0 +1,14 @@
+kind,filename,sha256,size_bytes,storage,public_url,notes
+source,output/package-lock.json,dfcd9dfb3807df48a07284474e26b97f4b89123e6676e8e0508957b1018a2ff0,14714,embedded,,原始源码/项目配置，未修改
+source,output/package.json,c87827a7606c63146fbb1d12e0ac4132b3b7d3e1a2713ddeb7030b27470bed02,424,embedded,,原始源码/项目配置，未修改
+source,output/scripts/browser_test.mjs,237a9920bd72e18f6656df05e6994b0bdaaa11c39c67c57ba58bcc11c5e43c0d,12148,embedded,,原始源码/项目配置，未修改
+source,output/scripts/build.mjs,80d82c49d6728670a0d3558a772809bbb5e1ae3226350e8d8890a11aedf137e8,1260,embedded,,原始源码/项目配置，未修改
+source,output/scripts/preview.mjs,55179c4607c7f69c2a091f982bd2cb5fce660ff2305643512112d711c7b380a5,2512,embedded,,原始源码/项目配置，未修改
+source,output/scripts/verify.mjs,c14b4e9ed1a9694da729517dac152d7cf057e9d8dc0c659a59d47ee7e1c29ea2,1471,embedded,,原始源码/项目配置，未修改
+source,output/src/index.template.html,2242fa454e18f4351403b774d1f1ec7869891c09d779d8d93fe280f2945c86ab,14187,embedded,,原始源码/项目配置，未修改
+source,output/src/main.js,151a4910f648cf37732202e8ef89b12ba01e0135f0ae6600036c87c776cb307b,20561,embedded,,原始源码/项目配置，未修改
+source,output/src/physics.js,ac1c670044645aa1b0809bc68405b498055faf221ec5c686b7d9a973d5f0934b,14217,embedded,,原始源码/项目配置，未修改
+source,output/src/route.js,e0036a3ed991a354e569fdb937ca9d00e5447db0fcb3f149cc76aaa2e4df8484,32125,embedded,,原始源码/项目配置，未修改
+source,output/src/scene.js,b1d632e08e50b5135be81718777ee8b9161826b74bd2aad4ae6ae64b7de8ef14,18228,embedded,,原始源码/项目配置，未修改
+original_full_project,new-chat-9.zip,a13ae4722f60a716f0b7e6a21a47470c3d806fb24881f8a50d47d1a31744ae98,37690846,archived_pending_release,,原始ZIP保留，未公开上传依赖与Mac元数据
+original_single_html,aureum.html,47b32717b725f978f6996fa736083db557e9f2c7e37f30fee64929e5523843a0,2641654,archived_pending_release,,内联依赖及许可声明审阅后再公开

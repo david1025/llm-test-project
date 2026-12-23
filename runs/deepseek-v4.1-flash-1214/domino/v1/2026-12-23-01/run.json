@@ -1,0 +1,40 @@
+{
+  "model_id": "deepseek-v4.1-flash-1214",
+  "model_version": "1214",
+  "client": "豆包工作",
+  "task_id": "domino",
+  "task_version": "v1",
+  "task_commit": null,
+  "run_id": "2026-12-23-01",
+  "started_at": null,
+  "received_date": "2026-12-23",
+  "environment": {
+    "os": "macOS",
+    "device": null,
+    "mode": "本地电脑"
+  },
+  "settings": {
+    "thinking_mode": "high"
+  },
+  "elapsed_s": 5799,
+  "tokens": null,
+  "cost": null,
+  "currency": null,
+  "followups": null,
+  "status": "delivered",
+  "verification": "passed_core",
+  "score": null,
+  "score_max": null,
+  "notes": "独立Rapier回放319块全倒，单块起点缺口与上坡段移除均断链。",
+  "elapsed_source": "用户提供的客户端截图：1小时36分39秒；单次端到端任务耗时，包含模型执行/工程生成和修复，不代表官方API速度。",
+  "metrics": {
+    "default_total": 319,
+    "default_fallen": 319,
+    "default_elapsed_sim_s": 89.38333333333334,
+    "no_trigger_fallen_12s": 0,
+    "one_gap_fallen": 8,
+    "two_gap_fallen": 8,
+    "ascent_removed_fallen": 90,
+    "ascent_removed_finale": 0
+  }
+}

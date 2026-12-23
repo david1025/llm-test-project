@@ -1,7 +1,7 @@
 {
   "model_id": "kimi-k3.2-flash",
   "model_version": "K3.2 Flash",
-  "client": null,
+  "client": "豆包工作",
   "task_id": "domino",
   "task_version": "v1",
   "task_commit": null,
@@ -9,19 +9,20 @@
   "started_at": null,
   "received_date": "2026-12-23",
   "environment": {
-    "os": null,
-    "device": null
+    "os": "macOS",
+    "device": null,
+    "mode": "本地电脑"
   },
   "settings": {
-    "thinking_mode": null
+    "thinking_mode": "high"
   },
-  "elapsed_s": null,
+  "elapsed_s": 5155,
   "tokens": null,
   "cost": null,
   "currency": null,
   "followups": null,
   "status": "delivered",
-  "verification": "partial",
+  "verification": "passed_core",
   "score": null,
   "score_max": null,
   "notes": "真实Rapier物理核心回放530/530，双缺口与关键触发件移除断链；界面未独立验证。",
@@ -31,5 +32,6 @@
     "default_elapsed_sim_s": 113,
     "two_gap_fallen": 12,
     "gate_removed_finale": 0
-  }
+  },
+  "elapsed_source": "用户提供客户端截图：1小时25分55秒；单次端到端任务耗时，仅参考，不代表官方API速度。"
 }

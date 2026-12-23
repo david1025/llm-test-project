@@ -1,0 +1,3 @@
+model,client,thinking,task_elapsed_seconds,dominoes,default_fallen,default_simulation_seconds,no_trigger_fallen_12s,single_gap_result,double_gap_fallen,core_trigger_removed_result,verification
+Kimi K3.2 Flash,豆包工作,high,5155,530,530,113,0,起点#111单块缺口可跨过；90秒406块倒且仍在推进,12,移除摆门触发#138，终章0/275,passed_core
+DeepSeek V4.1 Flash 1214,豆包工作,high,5799,319,319,89.38333333,0,起点#8单块缺口仅8块倒，未触发终章,8,移除上坡#90，终章0/211,passed_core
